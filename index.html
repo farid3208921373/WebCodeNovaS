@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeNova Solutions</title>
+
+    <!-- Tipografía -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="icon" type="image/png" href="favico2.png">
+
+
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header>
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="imagenes/Code nova.png" alt="Logo" class="logo">
+                <span class="logo-text">CodeNova Solutions</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="servicios.html">servicios</a></li>
+                <li><a href="portafolio.html">Portafolio</a></li>
+                <li><a href="contacto.html">Contacto</a></li>
+            </ul>
+
+            <!-- Menú móvil -->
+            <div class="menu-toggle" id="menu-toggle">☰</div>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>CodeNova Solutions</h1>
+        <p>
+            “Transformamos desafíos tecnológicos en oportunidades<br>
+            mediante soluciones inteligentes y desarrollo de calidad.”
+        </p>
+    </section>
+
+    <!-- DESCRIPCIÓN -->
+    <section class="about">
+        <h2>¿Quiénes Somos?</h2>
+        <p>
+            En Code Nova Solutions desarrollamos software empresarial diseñado para optimizar procesos,
+            mejorar la productividad y potenciar el crecimiento de las organizaciones.
+        </p>
+
+        <p>
+            Creamos soluciones tecnológicas robustas, escalables y adaptadas a las necesidades de cada cliente.
+            Aplicamos metodologías modernas, herramientas avanzadas y un enfoque orientado a la innovación.
+        </p>
+
+        <p>
+            Nuestro compromiso: convertir ideas en soluciones inteligentes que generen valor real,
+            mejoren la operación interna y fortalezcan la competitividad en un mundo digital.
+        </p>
+    </section>
+
+<script>
+    // Menú móvil
+    const toggle = document.getElementById('menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    toggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>

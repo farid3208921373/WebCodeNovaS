@@ -1,0 +1,116 @@
+/* ========= ESTILOS GENERALES ========= */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(135deg, #0a1f33, #123c63); /* Degradado azul oscuro */
+    color: #e8eef5;
+}
+
+/* Centrado */
+.centrar-texto {
+    text-align: center;
+}
+
+/* Tipo de texto general */
+.texto {
+    line-height: 1.7;
+    font-size: 18px;
+}
+
+/* ========= TITULOS ========= */
+
+h1 {
+    margin-top: 40px;
+    font-size: 42px;
+    color: #ffffff;
+    font-weight: 700;
+    text-shadow: 0 3px 10px rgba(0,0,0,0.4);
+}
+
+/* Subtítulos */
+h2 {
+    font-size: 28px;
+    color: #a8c6e5; 
+    margin-top: 50px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+/* Titulos de cada servicio */
+h3 {
+    font-size: 22px;
+    color: #d1e6ff;
+    margin-bottom: 5px;
+    margin-top: 20px;
+}
+
+/* ========= CONTENEDOR PRINCIPAL ========= */
+
+article {
+    max-width: 900px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.06); /* Transparencia elegante */
+    padding: 40px;
+    border-radius: 14px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.35);
+    margin-top: 30px;
+    margin-bottom: 40px;
+}
+
+/* ========= LISTAS ========= */
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: rgba(255, 255, 255, 0.10);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    border-left: 4px solid #46a0ff; /* Línea azul moderna */
+    transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+/* Hover con efecto moderno */
+li:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
+    border-left-color: #74c1ff;
+}
+
+/* Párrafos dentro de los servicios */
+li p {
+    margin: 10px 0 0 0;
+    color: #dce6f2;
+}
+
+/* ========= VERSIÓN RESPONSIVA ========= */
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 32px;
+    }
+
+    article {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    .texto {
+        font-size: 16px;
+    }
+}

@@ -1,0 +1,130 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+    background: #0e172a;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 20px;
+}
+
+/* Contenedor */
+.contact-container {
+    width: 100%;
+    max-width: 600px;
+}
+
+/* Formulario */
+.contact-form {
+    background: #112240;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    animation: fadeIn 1.3s ease;
+}
+
+/* Título */
+.contact-form h2 {
+    color: #27b4f5;
+    font-size: 32px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+.subtitle {
+    color: #c7d5f7;
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+.input-group label {
+    color: #c7d5f7;
+    font-size: 15px;
+    margin-top: 10px;
+    display: block;
+}
+
+.input-group input,
+.input-group textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    margin-top: 5px;
+    background: #0a192f;
+    color: white;
+    font-size: 15px;
+    border: 1px solid #1c2f4a;
+    transition: 0.3s;
+}
+
+/* Hover y focus */
+.input-group input:focus,
+.input-group textarea:focus {
+    border-color: #27b4f5;
+    box-shadow: 0 0 8px rgba(39, 180, 245, 0.4);
+}
+
+/* Links */
+.form-links {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.form-links a {
+    color: #27b4f5;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.form-links a:hover {
+    color: #5edcff;
+}
+
+/* Botón */
+.btn {
+    width: 100%;
+    margin-top: 25px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #27b4f5;
+    color: #0e172a;
+    font-size: 17px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #5edcff;
+}
+
+/* Animación entrada */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .contact-form {
+        padding: 25px;
+    }
+
+    .contact-form h2 {
+        font-size: 26px;
+    }
+
+    .btn {
+        font-size: 16px;
+    }
+}
